@@ -670,7 +670,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0
   color: var(--text);
 }
 
-/* Lightbox – almost full screen on hover/click */
+/* Lightbox - almost full screen on hover/click */
 .lightbox {
   display: none;
   position: fixed;
@@ -1155,4 +1155,52 @@ section[id] {
 }
 @media (max-width: 768px) {
   .table-swipe-hint { display: block; }
+}
+
+/* ===== Flow bars (code-style system flows) ===== */
+.flow-bar {
+  display: block;
+  width: 100%;
+  background: #1e1b4b;
+  color: #ffffff;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.95rem 1.35rem;
+  border-radius: 14px;
+  margin-top: 0.85rem;
+  line-height: 1.45;
+  box-shadow: 0 4px 14px rgba(30, 27, 75, 0.25);
+  white-space: normal;
+  word-break: break-word;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.flow-bar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(30, 27, 75, 0.32);
+}
+.flow-bar .arrow {
+  opacity: 0.7;
+  margin: 0 0.35em;
+  font-weight: 400;
+}
+.flow-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+.flow-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+@media (max-width: 600px) {
+  .flow-bar {
+    font-size: 0.72rem;
+    padding: 0.8rem 1rem;
+    letter-spacing: 0.02em;
+  }
 }
